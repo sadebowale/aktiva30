@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKTIVA 30 — First 30 Days in Riga</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body { background: #eef2f7; display: flex; justify-content: center; min-height: 100vh; }
+  .phone { width: 100%; max-width: 430px; background: #f7f9fc; min-height: 100vh; box-shadow: 0 0 30px rgba(0,0,0,.15); }
+
+  /* ===== HEADER ===== */
+  .header { background: #0e1b31; padding: 16px 16px 18px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .badge { display: inline-flex; gap: 6px; align-items: center; background: rgba(255,255,255,.12);
+           border: 1px solid rgba(230,140,40,.6); border-radius: 6px; padding: 4px 8px; }
+  .badge b { color: #e68c28; font-size: 11px; letter-spacing: .5px; }
+  .badge span { color: rgba(255,255,255,.6); font-size: 11px; }
+  .qrbtn { background: rgba(255,255,255,.15); color: #fff; border: none; border-radius: 8px;
+           padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .title { display: flex; align-items: baseline; gap: 6px; margin-bottom: 8px; }
+  .title h1 { color: #fff; font-size: 26px; font-weight: 900; letter-spacing: 1px; }
+  .title .thirty { color: #f59e0b; font-size: 26px; font-weight: 900; }
+  .desc { color: rgba(255,255,255,.85); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
+
+  .statuscard, .progresscard { background: #10203b; border-radius: 12px; padding: 12px; }
+  .statuscard { margin-bottom: 10px; }
+  .statuslabel { display: flex; align-items: center; gap: 6px; color: #fff; font-size: 13px; font-weight: 500; margin-bottom: 10px; }
+  .statuslabel .tail { margin-left: auto; color: #f59e0b; font-size: 11px; font-weight: 400; }
+  .statusbtns { display: flex; gap: 8px; }
+  .statusbtns button { flex: 1; padding: 10px 0; border: none; border-radius: 10px; color: #fff;
+                       font-size: 14px; font-weight: 600; background: rgba(255,255,255,.1); cursor: pointer; transition: background .2s; }
+  .statusbtns button.active { background: #d97706; }
+
+  .progresscard .rowtop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .readylbl { color: rgba(255,255,255,.6); font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+  .readytxt { color: #fff; font-size: 13px; font-weight: 600; margin-top: 3px; }
+  .pct { color: #f59e0b; font-size: 22px; font-weight: 700; }
+  .bar { height: 8px; background: rgba(255,255,255,.15); border-radius: 4px; overflow: hidden; }
+  .barfill { height: 100%; background: #f59e0b; border-radius: 4px; width: 0%; transition: width .4s ease; }
+
+  /* ===== BODY ===== */
+  .content { padding: 14px; }
+  .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; }
+  .tabs button { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; border: none;
+                 border-radius: 20px; padding: 10px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+                 background: #fff; color: #4b5563; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+  .tabs button.active { background: #0e1b31; color: #fff; }
+
+  .banner { display: flex; gap: 10px; align-items: flex-start; background: #fef3c7; border-radius: 10px;
+             padding: 12px; margin-bottom: 12px; font-size: 12px; color: #78470a; }
+  .banner .reset { margin-left: auto; border: none; background: none; color: #d97706; font-weight: 700; font-size: 12px; cursor: pointer; }
+
+  .taskcard { background: #fff; border-radius: 12px; box-shadow: 0 2px 4px rgba(0,0,0,.04); margin-bottom: 12px; overflow: hidden; }
+  .taskhead { display: flex; gap: 12px; padding: 14px; cursor: pointer; }
+  .checkbox { border: none; background: none; font-size: 22px; color: rgba(120,120,120,.6); cursor: pointer; line-height: 1; }
+  .checkbox.done { color: #d97706; }
+  .taskmain { flex: 1; }
+  .tasktitle { font-size: 14px; font-weight: 700; color: #111827; margin-bottom: 6px; }
+  .taskmeta { display: flex; gap: 6px; align-items: center; font-size: 11px; color: #9ca3af; flex-wrap: wrap; }
+  .urgent { background: rgba(220,38,38,.1); color: #dc2626; font-size: 10px; font-weight: 700;
+            border-radius: 4px; padding: 2px 6px; }
+  .chev { border: none; background: none; color: #9ca3af; font-size: 14px; cursor: pointer; transition: transform .2s; }
+  .chev.open { transform: rotate(180deg); }
+  .taskdetail { display: none; border-top: 1px solid #eee; background: #f9fafb; padding: 14px; }
+  .taskdetail.open { display: block; }
+  .instrlbl { font-size: 12px; font-weight: 700; color: #6b7280; margin-bottom: 8px; }
+  .detailitem { display: flex; gap: 6px; font-size: 12px; color: #374151; margin-bottom: 6px; }
+  .detailitem .dot { color: #d97706; }
+  .done-title { text-decoration: line-through; opacity: .55; }
+  .toast { position: fixed; bottom: 70px; left: 50%; transform: translateX(-50%); background: #0e1b31; color: #fff;
+           padding: 10px 18px; border-radius: 8px; font-size: 13px; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  .empty { text-align: center; color: #9ca3af; font-size: 13px; padding: 30px 10px; }
+</style>
+</head>
+<body>
+<div class="phone">
+
+  <div class="header">
+    <div class="topbar">
+      <div class="badge"><b>RIGA HUB</b><span>v1.0 MVP</span></div>
+      <button class="qrbtn" onclick="shareApp()">⇪ Share</button>
+    </div>
+    <div class="title"><h1>AKTIVA</h1><span class="thirty">30</span></div>
+    <div class="desc">Your step-by-step survival roadmap for the first 30 days as an international student in Riga, Latvia.</div>
+
+    <div class="statuscard">
+      <div class="statuslabel">👤 Select Your Student Status: <span class="tail">Tailored Checklist</span></div>
+      <div class="statusbtns">
+        <button id="btn-nonEU" class="active" onclick="setStatus('nonEU')">🌏 Non-EU / Visa</button>
+        <button id="btn-eu" onclick="setStatus('eu')">EU / EEA Citizen</button>
+      </div>
+    </div>
+
+    <div class="progresscard">
+      <div class="rowtop">
+        <div>
+          <div class="readylbl">30-DAY READINESS</div>
+          <div class="readytxt" id="readytxt">0 of 7 tasks done</div>
+        </div>
+        <div class="pct" id="pct">0%</div>
+      </div>
+      <div class="bar"><div class="barfill" id="barfill"></div></div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="tabs">
+      <button id="tab-roadmap" class="active" onclick="setTab('roadmap')">✔ 30-Day Roadmap</button>
+      <button id="tab-transport" onclick="setTab('transport')">🚊 Transport Starter</button>
+      <button id="tab-docs" onclick="setTab('docs')">📄 Docs &amp; Banking</button>
+    </div>
+
+    <div class="banner">
+      <span>ℹ️</span>
+      <span>Tap any task card to expand step-by-step instructions. Progress saves automatically.</span>
+      <button class="reset" onclick="resetAll()">Reset</button>
+    </div>
+
+    <div id="tasklist"></div>
+  </div>
+</div>
+<div class="toast" id="toast">Link copied — share with a friend!</div>
+
+<script>
+const TASKS = [
+  { n:1, title:"Register at Office of Citizenship and Migration Affairs (OCMA)", cat:"Docs", timing:"Day 1-3", urgent:true, nonEUOnly:true,
+    details:["Visit OCMA with visa and passport","Submit biometric data for residence permit","Address: Čiekurkalna 1. līnija 1, Riga"] },
+  { n:2, title:"Buy E-talons / Student Public Transport Pass", cat:"Transport", timing:"Day 1-2", urgent:false, nonEUOnly:false,
+    details:["Get student certificate from university","Visit Rīgas Satiksme customer center","Get 1-month student ticket discount"] },
+  { n:3, title:"Obtain Latvian SIM Card (LMT, Tele2, or Bite)", cat:"Communication", timing:"Day 1", urgent:false, nonEUOnly:false,
+    details:["Buy prepaid SIM card (Zelta Zivtiņa, LMT Karte, or Bite)","Available at Narvesen kiosks or supermarkets","Top up package with data"] },
+  { n:4, title:"Open a local Bank Account / Revolut", cat:"Docs", timing:"Day 2-5", urgent:false, nonEUOnly:false,
+    details:["Open EU IBAN account (Swedbank, SEB, Citadele, or Revolut)","Required for local stipends, rent, and payments"] },
+  { n:5, title:"Visit University International Office & Check-in", cat:"Uni", timing:"Day 1-2", urgent:false, nonEUOnly:false,
+    details:["Bring original diploma and passport","Get student ID card / ISIC","Sign enrollment registration forms"] },
+  { n:6, title:"Register Temporary Address in Riga", cat:"Docs", timing:"Day 3-7", urgent:false, nonEUOnly:false,
+    details:["Declare place of residence at local municipality (Mājokļu un vides departaments)","Or register via Latvija.lv if E-ID is ready"] },
+  { n:7, title:"Health Insurance Verification", cat:"Docs", timing:"Day 1-5", urgent:true, nonEUOnly:true,
+    details:["Verify international medical policy validity","Must cover the minimum amount required by OCMA rules"] },
+];
+
+let status = 'nonEU';
+let tab = 'roadmap';
+let done = {};
+try { done = JSON.parse(localStorage.getItem('aktiva30') || '{}'); } catch(e) { done = {}; }
+
+function relevantTasks() {
+  return TASKS.filter(t => !(status === 'eu' && t.nonEUOnly));
+}
+function filteredTasks() {
+  return relevantTasks().filter(t => {
+    if (tab === 'transport') return t.cat === 'Transport';
+    if (tab === 'docs') return t.cat === 'Docs';
+    return true;
+  });
+}
+
+function render() {
+  const rel = relevantTasks();
+  const total = rel.length;
+  const completed = rel.filter(t => done[t.n]).length;
+  const pct = total ? Math.round(completed / total * 100) : 0;
+  document.getElementById('readytxt').textContent = completed + ' of ' + total + ' tasks done';
+  document.getElementById('pct').textContent = pct + '%';
+  document.getElementById('barfill').style.width = pct + '%';
+
+  document.getElementById('btn-nonEU').classList.toggle('active', status === 'nonEU');
+  document.getElementById('btn-eu').classList.toggle('active', status === 'eu');
+  ['roadmap','transport','docs'].forEach(t =>
+    document.getElementById('tab-' + t).classList.toggle('active', tab === t));
+
+  const list = document.getElementById('tasklist');
+  const items = filteredTasks();
+  if (!items.length) { list.innerHTML = '<div class="empty">No tasks in this category — check the 30-Day Roadmap tab.</div>'; return; }
+  list.innerHTML = items.map(t => `
+    <div class="taskcard">
+      <div class="taskhead" onclick="toggleDetail(${t.n})">
+        <button class="checkbox ${done[t.n] ? 'done' : ''}" onclick="event.stopPropagation(); toggleTask(${t.n})">${done[t.n] ? '✅' : '◯'}</button>
+        <div class="taskmain">
+          <div class="tasktitle ${done[t.n] ? 'done-title' : ''}">Task ${t.n}: ${t.title}</div>
+          <div class="taskmeta">
+            ${t.urgent ? '<span class="urgent">Urgent</span>' : ''}
+            <span>${t.timing}</span><span>•</span><span>${t.cat}</span>
+            ${t.nonEUOnly ? '<span>•</span><span>Non-EU only</span>' : ''}
+          </div>
+        </div>
+        <button class="chev" onclick="event.stopPropagation(); toggleDetail(${t.n})">▼</button>
+      </div>
+      <div class="taskdetail" id="det-${t.n}">
+        <div class="instrlbl">Instructions:</div>
+        ${t.details.map(d => `<div class="detailitem"><span class="dot">•</span><span>${d}</span></div>`).join('')}
+      </div>
+    </div>`).join('');
+}
+
+function setStatus(s) { status = s; render(); }
+function setTab(t) { tab = t; render(); }
+function toggleTask(n) { done[n] = !done[n]; try { localStorage.setItem('aktiva30', JSON.stringify(done)); } catch(e){} render(); }
+function toggleDetail(n) { document.getElementById('det-' + n).classList.toggle('open'); }
+function resetAll() { done = {}; try { localStorage.removeItem('aktiva30'); } catch(e){} render(); }
+function shareApp() {
+  const url = location.href;
+  if (navigator.share) { navigator.share({ title: 'AKTIVA 30', url }); }
+  else if (navigator.clipboard) { navigator.clipboard.writeText(url); showToast('Link copied — share with a friend!'); }
+  else { showToast('Copy this page URL to share.'); }
+}
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg; el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 2200);
+}
+render();
+</script>
+</body>
+</html>
