@@ -1,10 +1,12 @@
-# 🇱🇻 AKTĪVA 30
-### Your step-by-step survival roadmap for the first 30 days as an international student in Riga.
+# ![Latvia](https://flagcdn.com/w40/lv.png) AKTĪVA 30 — Rīga, Latvia
+
+![AKTĪVA 30 — live on a student's phone](assets/aktiva30-mockup.png)
+
+> Your step-by-step survival roadmap for the first 30 days as an international student in Riga.
 
 [![Live MVP](https://img.shields.io/badge/Live_MVP-aktiva30.vercel.app-brightgreen)](https://aktiva30.vercel.app)
 [![Status](https://img.shields.io/badge/Status-Active_Development-blue)](https://github.com/sadebowale/aktiva30)
 [![Partner](https://img.shields.io/badge/Partner-RSU_TikTok_Team-pink)](https://www.tiktok.com/@semester6super7project)
-
 ---
 
 ## 🎯 The Problem
