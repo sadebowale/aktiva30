@@ -69,5 +69,5 @@ We are actively seeking institutional support to make AKTĪVA 30 a permanent ass
 ### 🚀 Getting Started (Local Development)
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/aktiva30.git
+   git clone https://github.com/sadebowale/aktiva30.git
    cd aktiva30
