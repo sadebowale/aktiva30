@@ -2,18 +2,18 @@
 ### Your step-by-step survival roadmap for the first 30 days as an international student in Riga.
 
 [![Live MVP](https://img.shields.io/badge/Live_MVP-aktiva30.vercel.app-brightgreen)](https://aktiva30.vercel.app)
-[![Status](https://img.shields.io/badge/Status-Active_Development-blue)](https://github.com/your-username/aktiva30)
+[![Status](https://img.shields.io/badge/Status-Active_Development-blue)](https://github.com/sadebowale/aktiva30)
 [![Partner](https://img.shields.io/badge/Partner-RSU_TikTok_Team-pink)](https://www.tiktok.com/@semester6super7project)
 
 ---
 
 ## 🎯 The Problem
-Moving to a new country is overwhelming. International students in Riga currently juggle **4 to 10+ different apps, websites, and physical offices** just to settle in. 
+Moving to a new country is overwhelming. International students in Riga currently juggle **4 to 10+ different apps, websites, and physical offices** just to settle in.
 - 🚧 **Top Pain Points:** Public transport, accommodation paperwork, and mobile SIM setup.
 - 🤷 **Current Coping Mechanism:** Heavy reliance on "trial and error," random Facebook groups, or asking friends.
 
 ## 💡 The Solution
-**AKTĪVA 30** is a mobile-responsive, user-friendly web app designed specifically to solve these real-world onboarding challenges. It provides a single, trusted source of truth tailored to the student’s citizenship status (EU / Non-EU).
+**AKTĪVA 30** is a mobile-responsive, user-friendly web app designed specifically to solve these real-world onboarding challenges. It provides a single, trusted source of truth tailored to the student's citizenship status (EU / Non-EU).
 
 👉 **[Try the Live Prototype Here](https://aktiva30.vercel.app)**
 
@@ -55,11 +55,11 @@ We don't just build; we validate. Our development is driven by direct feedback f
 ## 🤝 For Partners & Stakeholders
 *Are you a university staff member, student union rep, or potential partner?*
 
-We are actively seeking institutional support to make AKTĪVA 30 a permanent asset for Riga's universities. 
+We are actively seeking institutional support to make AKTĪVA 30 a permanent asset for Riga's universities.
 - **University Integration:** We can white-label the app for RSU/RTU/LU to replace fragmented PDF welcome packs.
 - **Content Verification:** We need 30 mins/month with International Office staff to ensure legal/bureaucratic steps are 100% accurate.
 
-📩 **Contact the team:** [Your Email] | [Link to LinkedIn or Team Contact]
+📩 **Contact the team:** [your-email@example.com] · [LinkedIn / Team Contact Link]
 
 ---
 
