@@ -27,13 +27,18 @@ Moving to a new country is overwhelming. International students in Riga currentl
 4. **Expandable Instructions:** Step-by-step guides with addresses and practical tips.
 
 ---
-
 ## 📊 Traction & Validation
-We don't just build; we validate. Our development is driven by direct feedback from the international student community in Riga.
+We don't just build; we validate. Our development is driven by direct, ongoing feedback from the international student community in Riga.
 
-- 📈 **High Intent:** Early survey respondents rated their likelihood to use the app **4/5 to 5/5**.
-- 🗣️ **Strong Advocacy:** **100%** of respondents said they would *"Probably" or "Definitely"* recommend it to new arrivals.
-- 🤝 **Strategic Partnership:** Signed a **Mutual Promotion Accord (MoU)** with the **RSU IBSE TikTok Team** (`@semester6super7project`, 117.4K+ likes) for zero-cost, peer-to-peer user acquisition.
+- 📈 **Growing Dataset:** **18 early survey responses** collected (target: 50+ before final presentation).
+- 🗣️ **Strong Advocacy:** **100%** of respondents say they would *"Probably" or "Definitely"* recommend the app to new arrivals.
+- 💡 **Actionable User Insights:** We are already updating our v1.1 checklist based on free-text survey warnings, including:
+  - ⚠️ **Immigration Law:** Clarifying mandatory class attendance rules for Non-EU students to avoid visa/deportation risks.
+  - 💊 **Healthcare:** Adding a strict warning that Latvian pharmacies reject foreign prescriptions older than 3 months.
+  - 🛒 **Daily Life:** Building a directory for online shopping apps and affordable international grocery stores.
+- 🤝 **Strategic Partnership:** Signed a **Mutual Promotion Accord (MoU)** with the **RSU IBSE TikTok Team** for zero-cost, peer-to-peer user acquisition.
+
+👉 **[Take the 3-Minute Validation Survey Here](https://docs.google.com/forms/d/e/1FAIpQLSeDQnkKcXnWco8OYe-nI4yxKfRssVBYy0VIVC4rhxXx1zPL2g/viewform)** *(Help us reach our 50-response target!)*
 
 ---
 
