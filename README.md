@@ -1,7 +1,6 @@
 # ![Latvia](https://flagcdn.com/w40/lv.png) AKTĪVA 30 — Rīga, Latvia
 
-
-
+![AKTĪVA 30 — live on a student's phone](assets/aktiva30-mockup.png)
 
 > Your step-by-step survival roadmap for the first 30 days as an international student in Riga.
 
