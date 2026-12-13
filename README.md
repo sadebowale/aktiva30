@@ -7,6 +7,7 @@
 [![Live MVP](https://img.shields.io/badge/Live_MVP-aktiva30.vercel.app-brightgreen)](https://aktiva30.vercel.app)
 [![Status](https://img.shields.io/badge/Status-Active_Development-blue)](https://github.com/sadebowale/aktiva30)
 [![Partner](https://img.shields.io/badge/Partner-RSU_TikTok_Team-pink)](https://www.tiktok.com/@semester6super7project)
+[![Governance](https://img.shields.io/badge/Governance-Team_Charter_(v2,_Dec_2026)-purple)](./CHARTER.md)
 ---
 
 ## 🎯 The Problem
