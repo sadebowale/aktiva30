@@ -36,7 +36,7 @@ We don't just build; we validate. Our development is driven by direct, ongoing f
   - ⚠️ **Immigration Law:** Clarifying mandatory class attendance rules for Non-EU students to avoid visa/deportation risks.
   - 💊 **Healthcare:** Adding a strict warning that Latvian pharmacies reject foreign prescriptions older than 3 months.
   - 🛒 **Daily Life:** Building a directory for online shopping apps and affordable international grocery stores.
-- 🤝 **Strategic Partnership:** Signed a **Mutual Promotion Accord (MoU)** with the **RSU IBSE TikTok Team** for zero-cost, peer-to-peer user acquisition.
+- 🤝 **Strategic Partnership:** Concluded a **Mutual Promotion Accord (MoU)** with the **RSU IBSE TikTok Team** for zero-cost, peer-to-peer user acquisition.
 
 👉 **[Take the 3-Minute Validation Survey Here](https://docs.google.com/forms/d/e/1FAIpQLSeDQnkKcXnWco8OYe-nI4yxKfRssVBYy0VIVC4rhxXx1zPL2g/viewform)** *(Help us reach our 50-response target!)*
 
