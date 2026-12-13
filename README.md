@@ -50,13 +50,12 @@ We don't just build; we validate. Our development is driven by direct, ongoing f
 - **Version Control:** GitHub
 
 ---
-
 ## 🗺️ Roadmap: What Comes Next
 | Version | Focus | Key Deliverables |
 | :--- | :--- | :--- |
-| **v1.1** | Content Depth | Full 30-day task library, Official links (PMLP, Mobilly), English + Latvian versions. |
-| **v1.2** | Student-Driven | FAQ built from survey results, Top real pain points answered in-app. |
-| **v2.0** | Smart Companion | Email reminders for deadlines, Interactive map of key Riga locations, Built-in feedback loop. |
+| **v1.1** | **Content Depth & Hidden Rules** | Full 30-day task library. **Crucial updates based on survey feedback:** Mandatory attendance warnings for Non-EU students, and the "3-month prescription validity" rule for healthcare. Official links (PMLP, Mobilly). |
+| **v1.2** | **Student-Driven & Daily Life** | FAQ built from survey results. **New feature:** "Daily Life Directory" addressing survey requests for online shopping apps and affordable international grocery stores. Pilot at orientation events. |
+| **v2.0** | **Smart Companion** | Email reminders for deadlines (residence permits, course registration). Interactive map of key Riga locations. Built-in feedback loop. |
 
 ---
 
